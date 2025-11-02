@@ -2,9 +2,13 @@
 
 一个基于 Model Context Protocol (MCP) 的 MQScript 移动自动化脚本语言服务器。
 
+<a href="https://glama.ai/mcp/servers/@allegiant/MQScript_MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@allegiant/MQScript_MCP/badge" alt="MQScript Server MCP server" />
+</a>
+
 ## 概述
 
-本项目提供了一个全面的 MCP 服务器，支持 MQScript 移动自动化脚本语言的所有主要功能。通过这个服务器，AI 应用可以轻松生成和执行 MQScript 代码，用于移动设备自动化操作。
+本项目提供了一个全面的 MCP 服务器,支持 MQScript 移动自动化脚本语言的所有主要功能。通过这个服务器,AI 应用可以轻松生成和执行 MQScript 代码,用于移动设备自动化操作。
 
 ## 支持的功能
 
@@ -61,7 +65,7 @@ npm run dev
 
 ## MCP 客户端配置
 
-在支持 MCP 的客户端中，添加以下配置：
+在支持 MCP 的客户端中,添加以下配置:
 
 ```json
 {
@@ -188,4 +192,4 @@ MIT License
 
 ## 支持
 
-如果你在使用过程中遇到问题，请提交 Issue 或联系维护者。
+如果你在使用过程中遇到问题,请提交 Issue 或联系维护者。
